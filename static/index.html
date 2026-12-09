@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkulator Pajak Freelance</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Kalkulator Pajak Freelance</h1>
+    <span id="yearChip" class="chip"></span>
+  </div>
+  <div class="actions">
+    <button class="btn" id="addBtn" type="button">+ Tambah entri</button>
+    <label class="btn" for="excelInput">Unggah Excel</label>
+    <input id="excelInput" type="file" accept=".xlsx,.xlsm" hidden>
+    <button class="btn primary" id="pdfBtn" type="button">Laporan PDF</button>
+    <a class="btn" id="exportBtn" href="/api/export.xlsx">Unduh Excel</a>
+  </div>
+</header>
+<nav class="tabs" id="tabs" role="tablist"></nav>
+<main id="view"></main>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="modal"></dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>
